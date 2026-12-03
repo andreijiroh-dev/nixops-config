@@ -28,7 +28,7 @@ jobs:
       cancel-in-progress: false
       group: recoverykit-iso-builds
     name: Build custom Live CD ISO
-    runs-on: ubuntu-latest
+    runs-on: namespace-profile-main
     steps:
       # Free up disk space first for our builds
       - name: Free Disk Space
